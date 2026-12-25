@@ -1,7 +1,7 @@
 # Digital Literacy Portfolio
 ## About me
 My name is Sann reachselapich.
-I love studying philosophers and study about stoicism. 
+I love studying philosophy and study about stoicism. 
 Welcome to my digital literacy portfolio, a collection that showcases my ability to use digital tools thoughtfully, communicate effectively, and navigate online environments responsibly.
 
 ## Key Digital Literacy Skills
