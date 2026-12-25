@@ -10,3 +10,7 @@ Welcome to my digital literacy portfolio, a collection that showcases my ability
 - **Online safety and privacy:** Protecting personal information and recognizing risks such as phishing, scams, and misinformation.
 - **Technology proficiency:** Learning and using digital tools efficiently to complete tasks and solve problems.
 
+## Tools & Platforms
+- **Productivity:** Google Workspace, Microsoft Office
+- **Collaboration & Version Control:** GitHub, GitHub Desktop, Visual Studio Code
+- **Communication:** Email, Slack, Zoom
