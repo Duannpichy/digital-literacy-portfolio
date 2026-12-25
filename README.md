@@ -21,5 +21,7 @@ I enjoy studying philosophy, especially Stoicism.
 
 ## Featured Work & Goals
 
-- Building a personal digital literacy portfolio using Markdown and GitHub
-- Practicing safe online research, source verification, and digital communication
+- I wanted to build a personal digital literacy portfolio using Markdown and GitHub
+- I also want to personally safe online research, source verification, and digital communication
+## Why I Made This Repository
+I set up this repository to practice using GitHub as a digital portfolio and to keep track of my coursework and progress over time.
