@@ -4,7 +4,7 @@ My name is Sann reachselapich.
 I love studying philosophy and study about stoicism. 
 Welcome to my digital literacy portfolio, a collection that showcases my ability to use digital tools thoughtfully, communicate effectively, and navigate online environments responsibly.
 
-## Key Digital Literacy Skills
+## What I learned
 
 - **Information literacy:** I have the ability to recognize when I need information, evaluating, and verifying information from reliable sources.
 - **Digital communication:** Using digital platforms professionally and adapting communication for different audiences.
