@@ -25,3 +25,5 @@ I enjoy studying philosophy, especially Stoicism.
 - I also want to personally safe online research, source verification, and digital communication
 ## Why I Made This Repository
 I set up this repository to practice using GitHub as a digital portfolio and to keep track of my coursework and progress over time.
+## 
+-lawliiiettt@gmail.com
