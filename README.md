@@ -14,3 +14,6 @@ Welcome to my digital literacy portfolio, a collection that showcases my ability
 - **Productivity:** Google Workspace, Microsoft Office
 - **Collaboration & Version Control:** GitHub, GitHub Desktop, Visual Studio Code
 - **Communication:** Email, Slack, Zoom
+## Featured Work & Goals
+- Building a personal digital literacy portfolio using Markdown and GitHub
+- Practicing safe online research, source verification, and digital communication
